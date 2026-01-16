@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AniVerse 🌌
 
-## Getting Started
+AniVerse is a premium, high-performance anime streaming discovery platform built with **Next.js 15**, **Tailwind CSS 4**, and **TMDB API**. It features a sleek, modern UI inspired by top-tier streaming services like Netflix and Crunchyroll, with buttery-smooth animations and a focus on user experience.
 
-First, run the development server:
+![AniVerse Preview](https://via.placeholder.com/1200x600?text=AniVerse+Premium+Anime+Experience)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **🎬 Dynamic Hero Section**: A cinematic carousel featuring curated anime with smooth cross-fade and scale transitions powered by Framer Motion.
+- **🕒 Continue Watching**: Persistent watch history that tracks your progress across episodes and movies using local storage.
+- **🔥 Trending & Top Rated**: Real-time data fetching for Trending, Recent Episodes, Top Airing TV Shows, and Top Rated Movies.
+- **📱 Professional Grid Layout**: A responsive 2x6 grid system (on desktop) that optimizes content density while maintaining a clean aesthetic.
+- **🔍 Smart Search**: Instant search functionality with intelligent suggestions and anime-specific filtering.
+- **⚡ Performance Optimized**: GPU-accelerated animations and optimized image loading for a 60fps experience.
+- **🛠️ Detailed Anime Pages**: Comprehensive information including overviews, ratings, seasons, and episode lists.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **State Management**: [Zustand](https://zustand-demo.pmnd.rs/) (with Persistence)
+- **Data Fetching**: [SWR](https://swr.vercel.app/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **API**: [TMDB API](https://www.themoviedb.org/documentation/api)
 
-## Learn More
+## 🛠️ Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Node.js 18+
+- pnpm / npm / yarn
+- A TMDB API Key
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1. **Clone the repository**:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   git clone https://github.com/your-username/aniverse.git
+   cd aniverse
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+2. **Install dependencies**:
+
+   ```bash
+   pnpm install
+   ```
+
+3. **Set up environment variables**:
+   Create a `.env.local` file in the root directory and add your TMDB credentials:
+
+   ```env
+   NEXT_PUBLIC_TMDB_API_KEY=your_api_key_here
+   NEXT_PUBLIC_TMDB_BASE_URL=https://api.themoviedb.org/3
+   ```
+
+4. **Run the development server**:
+
+   ```bash
+   pnpm dev
+   ```
+
+Open [http://localhost:3000](http://localhost:3000) to see the app in action.
+
+## 📁 Project Structure
+
+- `app/`: Next.js App Router pages and layouts.
+- `components/`: Reusable UI components (Hero, Carousel, AnimeCard, etc.).
+- `lib/`: Utility functions, API clients, and state stores.
+- `public/`: Static assets and images.
+
+## 🎨 UI/UX Highlights
+
+- **Glassmorphism**: Subtle backdrop blurs and semi-transparent elements for a modern feel.
+- **Micro-interactions**: Hover effects on cards with image zooming and scale-up transitions.
+- **Dynamic Grids**: Smart layout that adjusts rows based on content availability to eliminate empty spaces.
+- **Dark Mode First**: A curated dark theme designed for comfortable long-term viewing.
+
+---
+
+Built with ❤️ by the AniVerse Team.
