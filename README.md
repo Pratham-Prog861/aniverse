@@ -2,8 +2,6 @@
 
 AniVerse is a premium, high-performance anime streaming discovery platform built with **Next.js 15**, **Tailwind CSS 4**, and **TMDB API**. It features a sleek, modern UI inspired by top-tier streaming services like Netflix and Crunchyroll, with buttery-smooth animations and a focus on user experience.
 
-![AniVerse Preview](https://via.placeholder.com/1200x600?text=AniVerse+Premium+Anime+Experience)
-
 ## ✨ Key Features
 
 - **🎬 Dynamic Hero Section**: A cinematic carousel featuring curated anime with smooth cross-fade and scale transitions powered by Framer Motion.
@@ -37,7 +35,7 @@ AniVerse is a premium, high-performance anime streaming discovery platform built
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/your-username/aniverse.git
+   git clone https://github.com/pratham-prog861/aniverse.git
    cd aniverse
    ```
 
