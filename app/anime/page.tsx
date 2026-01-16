@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import useSWR from "swr";
 import { Filter, Grid3x3, List } from "lucide-react";
@@ -42,7 +42,7 @@ const GENRES = [
   { id: 10749, name: "Romance" },
 ];
 
-export default function AnimeCatalogPage() {
+function AnimeCatalogContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const typeParam = searchParams.get("type") as "movie" | "tv" | "all" | null;
@@ -249,5 +249,29 @@ export default function AnimeCatalogPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function AnimeCatalogPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="container mx-auto px-4 py-8">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+            <div>
+              <h1 className="text-3xl md:text-4xl font-bold mb-2">
+                Loading...
+              </h1>
+              <p className="text-muted-foreground">Loading anime catalog</p>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+            <AnimeCardSkeleton count={12} />
+          </div>
+        </div>
+      }
+    >
+      <AnimeCatalogContent />
+    </Suspense>
   );
 }
